@@ -1,0 +1,3 @@
+- [ ] Build the authorized-image upload, preview, validation, brush mask editor, and comparison workspace.
+- [ ] Add real AI watermark-region detection and masked inpainting through Lovable AI; show safe failures.
+- [ ] Add actual image exports, recent results, clear history, retention, and verify the user flow.
