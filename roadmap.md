@@ -6,4 +6,4 @@
   - Verified end to end in a browser: sample image -> painted selection -> permission checkbox -> AI edit (200) -> PNG 2.96 MB and JPG 513 KB downloads -> history tile.
 - [x] Clear the console warning where an image tag renders before its preview address exists (`img src=""`).
   - Guarded the canvas, comparison, full-screen and history-tile image tags; re-ran the flow with zero warnings and a successful edit + download.
-- [ ] Pick and build the next milestone: publish, or add a new capability.
+- [ ] Diagnose why Vercel production watermark detection differs from Lovable Preview; fix only a verified cause and test detection on the deployed site.
